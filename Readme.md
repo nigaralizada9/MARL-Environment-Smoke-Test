@@ -111,12 +111,4 @@ The smoke test completed successfully.
 
 ---
 
-## Future Work
 
-The next phase of the project includes:
-
-* RLlib integration
-* PPO training
-* TensorBoard visualization
-* Performance evaluation
-* Chimpanzee vs. Bonobo behavior simulation
