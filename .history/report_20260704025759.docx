@@ -1,0 +1,38 @@
+## 1. Introduction
+
+Multi-Agent Reinforcement Learning (MARL) is an extension of Reinforcement Learning where multiple intelligent agents learn and interact within the same environment. Unlike single-agent reinforcement learning, MARL introduces cooperation, competition, communication, and coordination between multiple decision-making agents.
+
+The objective of this project was to successfully install and verify a modern MARL environment using the PettingZoo ecosystem before implementing more advanced research tasks. This smoke test serves as the foundation for future experiments involving cooperative learning and social behavior simulations.
+
+Operating System	Windows 11
+Python	3.11
+PettingZoo	1.26.1
+Gymnasium	1.2.2
+Ray RLlib	2.56.0
+SuperSuit	3.11.0
+Shimmy	2.0.1
+MPE2	1.1.0
+
+## 3. Installation
+
+A dedicated Python virtual environment was created to isolate project dependencies. Required packages were installed using pip, including PettingZoo, MPE2, Gymnasium, SuperSuit, Shimmy, and Ray RLlib.
+
+During installation, a temporary disk space issue occurred while installing Ray RLlib. After freeing disk space, the installation completed successfully. An additional issue occurred because Visual Studio Code initially used the system Python interpreter instead of the virtual environment. This was resolved by selecting the correct interpreter.
+
+
+## 4. Smoke Test
+
+The Simple Spread environment from MPE2 was selected for the smoke test because it represents a cooperative multi-agent scenario involving three agents.
+
+The environment was successfully initialized and reset. Each agent sequentially interacted with the environment by selecting randomly sampled actions. Rewards were returned correctly after each action, demonstrating that the interaction loop executed successfully without runtime errors.
+
+The successful execution of the environment confirms that the MARL software stack is correctly configured and ready for future reinforcement learning experiments.
+
+
+## 5. Conclusion
+
+The smoke test was completed successfully.
+
+All required software components were installed and verified. The Simple Spread environment executed correctly, and multiple agents interacted within the environment without errors.
+
+The completed setup provides a reliable foundation for future research involving RLlib training, cooperative learning algorithms, and more complex multi-agent simulations such as the planned Chimpanzee versus Bonobo behavioral model.
